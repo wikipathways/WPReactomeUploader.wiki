@@ -26,3 +26,14 @@ Set at 'Text File Encoding' (bottom left) UTF-8 under 'Other'.
 ![image](https://user-images.githubusercontent.com/26277832/94447956-b0f75780-01aa-11eb-9202-0aca7fbc65ee.png)
 
 
+8. In order to run the upload script, you have to have to input several arguments in Eclipse. Click on arrow next to the green run button (See image below), and select Run Configuration...
+
+![image](https://user-images.githubusercontent.com/26277832/57802485-56e12800-7756-11e9-8ad5-c63152cab9f4.png)
+
+17. Select Java Application, double click.
+
+![image](https://user-images.githubusercontent.com/26277832/94449707-ae95fd00-01ac-11eb-837f-5908afe0a9a0.png)
+
+
+18. Add the requested arguments (1-6; second tab in the Run  Configurations Panel), each on a new line, click Apply and then Run.
+
