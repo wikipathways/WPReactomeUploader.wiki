@@ -16,3 +16,5 @@ Note: the documentation below was Tested with:
 6. Click on finish.
 
 7. The different folders from the github repository should now appear on the left in your workspace (under package explorer).
+
+![image](https://user-images.githubusercontent.com/26277832/94447956-b0f75780-01aa-11eb-9202-0aca7fbc65ee.png)
