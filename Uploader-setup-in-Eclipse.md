@@ -17,4 +17,12 @@ Note: the documentation below was Tested with:
 
 7. The different folders from the github repository should now appear on the left in your workspace (under package explorer).
 
+
+
+*** In Eclipse in the appropriate workspace, click on 'Window' -> 'Preferences'.
+In the search field, enter encoding. Click under 'General' on 'Workspace'.
+Set at 'Text File Encoding' (bottom left) UTF-8 under 'Other'.
+
 ![image](https://user-images.githubusercontent.com/26277832/94447956-b0f75780-01aa-11eb-9202-0aca7fbc65ee.png)
+
+
