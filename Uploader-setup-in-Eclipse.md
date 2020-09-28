@@ -30,10 +30,10 @@ Set at 'Text File Encoding' (bottom left) UTF-8 under 'Other'.
 
 ![image](https://user-images.githubusercontent.com/26277832/57802485-56e12800-7756-11e9-8ad5-c63152cab9f4.png)
 
-17. Select Java Application, double click.
+9. Select Java Application, double click.
 
 ![image](https://user-images.githubusercontent.com/26277832/94449707-ae95fd00-01ac-11eb-837f-5908afe0a9a0.png)
 
 
-18. Add the requested arguments (1-6; second tab in the Run  Configurations Panel), each on a new line, click Apply and then Run.
+10. Add the requested arguments (1-6; second tab in the Run  Configurations Panel), each on a new line, click Apply and then Run.
 
