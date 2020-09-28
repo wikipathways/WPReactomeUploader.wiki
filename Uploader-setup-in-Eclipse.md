@@ -1,5 +1,5 @@
 Note: the documentation below was Tested with:
-* Eclipse IDE (2019-03), 64 bit, Linux (Ubuntu). 
+* Eclipse IDE (2019-03), 64 bit, Linux (Ubuntu). Please use UTF-8 encoding (this is automated in Linux, for Windows see ***).
 
 1. Download Eclipse, one of the Java developers versions ([download Neon 3](https://www.eclipse.org/downloads/packages/eclipse-ide-eclipse-committers/neon3))). ([other versions](https://www.eclipse.org/downloads/packages/release/neon/3))
 
