@@ -35,5 +35,8 @@ Set at 'Text File Encoding' (bottom left) UTF-8 under 'Other'.
 ![image](https://user-images.githubusercontent.com/26277832/94449707-ae95fd00-01ac-11eb-837f-5908afe0a9a0.png)
 
 
-10. Add the requested arguments (1-6; second tab in the Run  Configurations Panel), each on a new line, click Apply and then Run.
+10. Add the requested arguments (1-6; second tab in the Run Configurations Panel), each on a new line, click Apply and then Run.
+
+![image](https://user-images.githubusercontent.com/26277832/94909544-9cb1a400-04a3-11eb-969f-d80162922ec3.png)
+
 
